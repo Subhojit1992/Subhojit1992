@@ -1,14 +1,19 @@
 
-### <div align="left">I'm Subhojit, a full-time front-end developer and technical lead 👨‍💻 working since 2013 🚀</div>  
-  
+### Hi, I'm Subhojit, a Technical Lead building AI agents and full-stack web platforms 🚀
 
-- 🔭 I’m currently working on many cool projects  
-  
+I turn ideas into working software: the interface people use, the backend behind it, and the AI agents that do the heavy lifting.
 
-- ❓ Ask me about anything related to Front End and JS related stuff  
-  
+🔭 **Now:** building Landi, an AI agent platform for recruiters. Mostly frontend, plus backend work on agent tools, memory and RAG.
 
-- ⚡ Fun fact: I use tabs over spaces 😀  
+🤖 **Agentic AI:** agent harnesses, tools, memory, RAG and streaming chat.
+
+⚙️ **Full stack:** React, Next.js, TypeScript, Node.js and Python.
+
+📦 **Open source:** voca-http, userdnajs, ngx-magic-social-share and more below.
+
+❓ **Ask me about:** AI interfaces, micro-frontends, real-time apps and offline-first PWAs.
+
+⚡ **Fun fact:** I use tabs over spaces 😀
   
 
 <br/>  
